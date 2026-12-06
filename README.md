@@ -39,6 +39,8 @@
 
 GitHub Actions can generate a static SVG in your profile repository so your README does not depend on the public hosted endpoint. If you need private contribution data, add a custom token to Repository Secrets using the steps below.
 
+**▶ Watch: [How to set up GitHub Readme Streak Stats on your profile using GitHub Actions](https://www.youtube.com/watch?v=ZkKbwxCmHvA)**
+
 #### 1. Create the workflow file
 
 Create a folder in your repo named `.github` and within it a folder named `workflows` and add a file `/.github/workflows/streak-stats.yml` in your profile repo (`USERNAME/USERNAME`):
