@@ -94,7 +94,7 @@ If you are using a fork, replace `DenverCoder1` with the account or organization
 
 <img width="968" height="228" alt="image" src="https://github.com/user-attachments/assets/14d759ec-32af-428b-8560-0eeda30f8bbf" />
 
-##### For fine-grained details, a custom token can be provided to the script:
+##### A custom token can also be provided to the script if so desired:
 
 1. [Create a Personal Access Token](https://github.com/settings/tokens/new?description=GitHub%20Readme%20Streak%20Stats&scopes=repo,read:user) (PAT) with the desired scopes.
 2. Do not use the PAT directly in the workflow file; store it in the repository's GitHub Actions secrets (`Settings` > `Secrets and variables` > `Actions` -> `New repository secret`). Give it a descriptive name, such as `STREAK_STATS_TOKEN`.
