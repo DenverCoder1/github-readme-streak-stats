@@ -100,7 +100,7 @@ If you are using a fork, replace `DenverCoder1` with the account or organization
 2. Do not use the PAT directly in the workflow file; store it in the repository's GitHub Actions secrets (`Settings` > `Secrets and variables` > `Actions` -> `New repository secret`). Give it a descriptive name, such as `STREAK_STATS_TOKEN`.
 3. Update your workflow file to use the token with the name you specified:
 
-```
+```yaml
 - name: Generate streak stats
   uses: DenverCoder1/github-readme-streak-stats@v1
   with:
