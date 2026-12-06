@@ -372,6 +372,26 @@ final class RenderTest extends TestCase
     }
 
     /**
+     * Test optional current streak glow
+     */
+    public function testGlowParameter(): void
+    {
+        $render = generateCard($this->testStats, $this->testParams);
+        $this->assertStringNotContainsString("id='streak-fire-glow'", $render);
+        $this->assertStringNotContainsString("id='streak-number-glow'", $render);
+
+        $this->testParams["glow"] = "true";
+        $render = generateCard($this->testStats, $this->testParams);
+        $this->assertStringContainsString("id='streak-fire-glow'", $render);
+        $this->assertStringContainsString("id='streak-number-glow'", $render);
+        $this->assertStringContainsString("filter='url(#streak-fire-glow)'", $render);
+        $this->assertStringContainsString("filter='url(#streak-number-glow)'", $render);
+
+        $xml = simplexml_load_string($render);
+        $this->assertNotFalse($xml);
+    }
+
+    /**
      * Test excluded days of the week
      */
     public function testExcludeDaysParameter(): void

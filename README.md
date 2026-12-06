@@ -138,6 +138,7 @@ If the `theme` parameter is specified, any color customizations specified will b
 |          `stroke`          |        Stroke line color between sections        |                             **hex code** without `#` or **css color**                              |
 |           `ring`           |   Color of the ring around the current streak    |                             **hex code** without `#` or **css color**                              |
 |           `fire`           |          Color of the fire in the ring           |                             **hex code** without `#` or **css color**                              |
+|           `glow`           |       Add a subtle glow to the current streak fire and number (Default: `false`)       |                                         `true` or `false`                                          |
 |      `currStreakNum`       |              Current streak number               |                             **hex code** without `#` or **css color**                              |
 |         `sideNums`         |         Total and longest streak numbers         |                             **hex code** without `#` or **css color**                              |
 |     `currStreakLabel`      |               Current streak label               |                             **hex code** without `#` or **css color**                              |
