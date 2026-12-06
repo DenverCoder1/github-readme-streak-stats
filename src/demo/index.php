@@ -274,7 +274,7 @@ function renderCodeSnippet(string $type, string $id, string $label): void
 
                 <div id="panel-workflow" role="tabpanel" aria-labelledby="tab-workflow">
                     <p class="workflow-note">
-                        Create <code>.github/workflows/streak-stats.yml</code> in your profile repository. For private contributions, create a repository secret named <code>STREAK_STATS_TOKEN</code> and replace <code>${{ secrets.GITHUB_TOKEN }}</code> with <code>${{ secrets.STREAK_STATS_TOKEN }}</code> in the workflow below.
+                        Create <code>.github/workflows/streak-stats.yml</code> in your profile repository, then add `<img src="./profile/streak.svg" alt="GitHub Streak" />` to your `README.md` where you want the image to appear.
                     </p>
                     <?php renderCodeSnippet("workflow", "workflow-snippet", "Copy workflow code"); ?>
 
