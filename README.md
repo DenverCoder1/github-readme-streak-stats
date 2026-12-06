@@ -39,16 +39,7 @@
 
 GitHub Actions can generate a static SVG in your profile repository so your README does not depend on the public hosted endpoint. If you need private contribution data, add a custom token to Repository Secrets using the steps below.
 
-<details>
-  <summary>Adding a Custom Token to Repository Secrets</summary><br/>
-
-1. Visit [this link](https://github.com/settings/tokens/new?description=GitHub%20Readme%20Streak%20Stats) to create a new Personal Access Token (no scopes required)
-2. Scroll to the bottom and click **"Generate token"**
-3. Visit your profile repository settings (Secrets and Variables > Actions) `https://github.com/[YOUR USERNAME]/[YOUR USERNAME]/settings/secrets/actions`
-4. Click "New Repository Secret" and create a secret with a custom name (eg. `STREAK_STATS_TOKEN`) and your token from step 2 as the value.
-5. Replace `${{ secrets.GITHUB_TOKEN }}` in the yml file below with `${{ secrets.STREAK_STATS_TOKEN }}` (using the custom name you gave the secret).
-
-</details>
+**▶ Watch: [How to set up GitHub Readme Streak Stats on your profile using GitHub Actions](https://www.youtube.com/watch?v=ZkKbwxCmHvA)**
 
 #### 1. Create the workflow file
 
@@ -99,9 +90,13 @@ Add this to your profile `README.md` file where you want the stats to appear:
 
 If you are using a fork, replace `DenverCoder1` with the account or organization that hosts your fork.
 
-For private contributions, you will need a Personal Access Token (PAT):
+##### For private contributions, you will need enable Private Contributions on your contribution graph from your profile page:
 
-1. [Create a Personal Access Token](https://github.com/settings/tokens) (PAT) with the repo scope.
+<img width="968" height="228" alt="image" src="https://github.com/user-attachments/assets/14d759ec-32af-428b-8560-0eeda30f8bbf" />
+
+##### For fine-grained details, a custom token can be provided to the script:
+
+1. [Create a Personal Access Token](https://github.com/settings/tokens/new?description=GitHub%20Readme%20Streak%20Stats&scopes=repo,read:user) (PAT) with the desired scopes.
 2. Do not use the PAT directly in the workflow file; store it in the repository's GitHub Actions secrets (`Settings` > `Secrets and variables` > `Actions` -> `New repository secret`). Give it a descriptive name, such as `STREAK_STATS_TOKEN`.
 3. Update your workflow file to use the token with the name you specified:
 
