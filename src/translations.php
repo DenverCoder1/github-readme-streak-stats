@@ -300,6 +300,15 @@ return [
         "Present" => "Saiki",
         "Excluding {days}" => "Ora kelebu {days}",
     ],
+    "ka" => [
+        "Total Contributions" => "კონტრიბუციების ჯამი",
+        "Current Streak" => "მიმდინარე სერია",
+        "Longest Streak" => "უგრძელესი სერია",
+        "Week Streak" => "კვირეული სერია",
+        "Longest Week Streak" => "უგრძელესი კვირეული სერია",
+        "Present" => "დღემდე",
+        "Excluding {days}" => "გამონაკლისი: {days}",
+    ],
     "kk" => [
         "Total Contributions" => "Жалпы үлес",
         "Current Streak" => "Ағымдағы серия",
