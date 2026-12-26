@@ -90,6 +90,8 @@ composer test
 
 This project uses Prettier for formatting PHP, Markdown, JavaScript and CSS files.
 
+For pull requests from forks, the workflow checks formatting without pushing changes to your branch. If the check fails, run `composer lint-fix` locally, review the diff, and commit and push the fixes.
+
 ```bash
 # Run prettier and show the files that need to be fixed
 composer lint
