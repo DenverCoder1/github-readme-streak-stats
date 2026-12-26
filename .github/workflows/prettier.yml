@@ -15,6 +15,9 @@ on:
 jobs:
   prettier:
     runs-on: ubuntu-latest
+    env:
+      # Fork PRs have a read-only token. Report formatting errors to the contributor.
+      AUTO_FORMAT: ${{ github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository }}
     steps:
       - name: Checkout Pull Request
         if: ${{ github.event_name == 'pull_request' }}
@@ -36,15 +39,17 @@ jobs:
         run: npm i
 
       - name: Lint with Prettier
-        continue-on-error: true
+        continue-on-error: ${{ env.AUTO_FORMAT == 'true' }}
         run: composer lint
 
       - name: Prettify code
+        if: env.AUTO_FORMAT == 'true'
         run: |
           composer lint-fix
           git diff
 
       - name: Commit changes
+        if: env.AUTO_FORMAT == 'true'
         uses: EndBug/add-and-commit@v9
         with:
           message: "style: Formatted code with Prettier"
